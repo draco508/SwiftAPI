@@ -1,20 +1,24 @@
 PODS:
   - CocoaAsyncSocket (7.6.5)
+  - SideMenu (6.5.0)
   - SnapKit (5.7.1)
 
 DEPENDENCIES:
   - CocoaAsyncSocket
+  - SideMenu
   - SnapKit (~> 5.7.0)
 
 SPEC REPOS:
   trunk:
     - CocoaAsyncSocket
+    - SideMenu
     - SnapKit
 
 SPEC CHECKSUMS:
   CocoaAsyncSocket: 065fd1e645c7abab64f7a6a2007a48038fdc6a99
+  SideMenu: f583187d21c5b1dd04c72002be544b555a2627a2
   SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
 
-PODFILE CHECKSUM: b43c1ac0d5dfa7528e6d15dcebaa59f0a027b152
+PODFILE CHECKSUM: 0edfd63a38d5a664088448559d265cafe2ceb260
 
 COCOAPODS: 1.16.2

@@ -7,20 +7,50 @@
 
 import UIKit
 import WebKit
+import SideMenu
 
 class TestViewController: UIViewController {
     
     @IBOutlet weak var clvListVideo: UICollectionView!
-    
+    // Khởi tạo luôn, không để nil
+    private var menuVC: MenuVC = MenuVC()
     private var listVideo: [VideoItem] = []
     
     override func viewDidLoad() {
         super.viewDidLoad()
+        
+        // Tạo SideMenuNavigationController chứa menu
+        let menuVC = MenuListController()
+        let menu = SideMenuNavigationController(rootViewController: menuVC)
+        menu.leftSide = true
+        SideMenuManager.default.leftMenuNavigationController = menu
+        
+        // Nút menu
+        navigationItem.leftBarButtonItem = UIBarButtonItem(
+            title: "☰",
+            style: .plain,
+            target: self,
+            action: #selector(openMenu)
+        )
+        
+        
         setupCollectionView()
         loadVideos()
         
     }
     
+    @objc func openMenu() {
+        if let menu = SideMenuManager.default.leftMenuNavigationController {
+            present(menu, animated: true, completion: nil)
+        }
+    }
+    
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        navigationController?.setNavigationBarHidden(false, animated: true)
+    }
+    
+   
     private func setupCollectionView() {
         let nib = UINib(nibName: "VideoCell", bundle: nil)
         clvListVideo.register(nib, forCellWithReuseIdentifier: "VideoCell")
@@ -35,6 +65,9 @@ class TestViewController: UIViewController {
         layout.sectionInset = UIEdgeInsets(top: 16, left: 16, bottom: 16, right: 16)
         clvListVideo.collectionViewLayout = layout
     }
+    
+    
+   
     
     private func loadVideos() {
         Task { @MainActor in
@@ -91,7 +124,7 @@ class TestViewController: UIViewController {
             </html>
             """
     }
-
+    
 }
 
 extension TestViewController: UICollectionViewDelegateFlowLayout {
@@ -127,3 +160,31 @@ extension TestViewController: UICollectionViewDataSource {
     
     
 }
+
+// Controller chứa danh sách menu
+// Controller chứa danh sách menu
+class MenuListController: UITableViewController {
+    let items = ["Lấy toàn bộ video", "Lấy 1 video", "Lưu video"]
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        // Nền menu tối
+        tableView.backgroundColor = UIColor.darkGray
+        tableView.separatorStyle = .none
+    }
+
+    override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+        return items.count
+    }
+
+    override func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell {
+        let cell = UITableViewCell(style: .default, reuseIdentifier: nil)
+        cell.textLabel?.text = items[indexPath.row]
+        cell.textLabel?.textColor = .white
+        cell.backgroundColor = UIColor.darkGray
+        cell.selectionStyle = .none
+        return cell
+    }
+}
+
