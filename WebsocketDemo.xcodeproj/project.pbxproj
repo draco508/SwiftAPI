@@ -1,0 +1,531 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		37D1D854FD94C8F494D09E5A /* Pods_WebsocketDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CA4720836B87097A62315D8 /* Pods_WebsocketDemo.framework */; };
+		F55FF9D02E4E0CDE00228C8A /* NIO in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9CF2E4E0CDE00228C8A /* NIO */; };
+		F55FF9D22E4E0CDE00228C8A /* NIOConcurrencyHelpers in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9D12E4E0CDE00228C8A /* NIOConcurrencyHelpers */; };
+		F55FF9D42E4E0CDE00228C8A /* NIOCore in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9D32E4E0CDE00228C8A /* NIOCore */; };
+		F55FF9D62E4E0CDE00228C8A /* NIOEmbedded in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9D52E4E0CDE00228C8A /* NIOEmbedded */; };
+		F55FF9D82E4E0CDE00228C8A /* NIOFoundationCompat in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9D72E4E0CDE00228C8A /* NIOFoundationCompat */; };
+		F55FF9DA2E4E0CDE00228C8A /* NIOHTTP1 in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9D92E4E0CDE00228C8A /* NIOHTTP1 */; };
+		F55FF9DC2E4E0CDE00228C8A /* NIOPosix in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9DB2E4E0CDE00228C8A /* NIOPosix */; };
+		F55FF9DE2E4E0CDE00228C8A /* NIOTLS in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9DD2E4E0CDE00228C8A /* NIOTLS */; };
+		F55FF9E02E4E0CDE00228C8A /* NIOTestUtils in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9DF2E4E0CDE00228C8A /* NIOTestUtils */; };
+		F55FF9E22E4E0CDE00228C8A /* NIOWebSocket in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9E12E4E0CDE00228C8A /* NIOWebSocket */; };
+		F55FF9E42E4E0CDE00228C8A /* _NIOConcurrency in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9E32E4E0CDE00228C8A /* _NIOConcurrency */; };
+		F55FF9E62E4E0CDE00228C8A /* _NIOFileSystem in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9E52E4E0CDE00228C8A /* _NIOFileSystem */; };
+		F55FF9E82E4E0CDE00228C8A /* _NIOFileSystemFoundationCompat in Frameworks */ = {isa = PBXBuildFile; productRef = F55FF9E72E4E0CDE00228C8A /* _NIOFileSystemFoundationCompat */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2CA4720836B87097A62315D8 /* Pods_WebsocketDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_WebsocketDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BA0242A06027F90A840B7FA /* Pods-WebsocketDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WebsocketDemo.release.xcconfig"; path = "Target Support Files/Pods-WebsocketDemo/Pods-WebsocketDemo.release.xcconfig"; sourceTree = "<group>"; };
+		D841D98A94FABF99497EC68C /* Pods-WebsocketDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-WebsocketDemo.debug.xcconfig"; path = "Target Support Files/Pods-WebsocketDemo/Pods-WebsocketDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		F50519F32E4C3E0600E3A521 /* WebsocketDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WebsocketDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		F5051A052E4C3E0B00E3A521 /* Exceptions for "WebsocketDemo" folder in "WebsocketDemo" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = F50519F22E4C3E0500E3A521 /* WebsocketDemo */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		F50519F52E4C3E0600E3A521 /* WebsocketDemo */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				F5051A052E4C3E0B00E3A521 /* Exceptions for "WebsocketDemo" folder in "WebsocketDemo" target */,
+			);
+			path = WebsocketDemo;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F50519F02E4C3E0500E3A521 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F55FF9D22E4E0CDE00228C8A /* NIOConcurrencyHelpers in Frameworks */,
+				F55FF9DC2E4E0CDE00228C8A /* NIOPosix in Frameworks */,
+				37D1D854FD94C8F494D09E5A /* Pods_WebsocketDemo.framework in Frameworks */,
+				F55FF9E42E4E0CDE00228C8A /* _NIOConcurrency in Frameworks */,
+				F55FF9D42E4E0CDE00228C8A /* NIOCore in Frameworks */,
+				F55FF9DA2E4E0CDE00228C8A /* NIOHTTP1 in Frameworks */,
+				F55FF9E02E4E0CDE00228C8A /* NIOTestUtils in Frameworks */,
+				F55FF9DE2E4E0CDE00228C8A /* NIOTLS in Frameworks */,
+				F55FF9E62E4E0CDE00228C8A /* _NIOFileSystem in Frameworks */,
+				F55FF9D02E4E0CDE00228C8A /* NIO in Frameworks */,
+				F55FF9D82E4E0CDE00228C8A /* NIOFoundationCompat in Frameworks */,
+				F55FF9E82E4E0CDE00228C8A /* _NIOFileSystemFoundationCompat in Frameworks */,
+				F55FF9E22E4E0CDE00228C8A /* NIOWebSocket in Frameworks */,
+				F55FF9D62E4E0CDE00228C8A /* NIOEmbedded in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3247DE682CB0FA90939519EA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				2CA4720836B87097A62315D8 /* Pods_WebsocketDemo.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F0DCCB663CAF3323C051329A /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				D841D98A94FABF99497EC68C /* Pods-WebsocketDemo.debug.xcconfig */,
+				4BA0242A06027F90A840B7FA /* Pods-WebsocketDemo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		F50519EA2E4C3E0500E3A521 = {
+			isa = PBXGroup;
+			children = (
+				F50519F52E4C3E0600E3A521 /* WebsocketDemo */,
+				F50519F42E4C3E0600E3A521 /* Products */,
+				F0DCCB663CAF3323C051329A /* Pods */,
+				3247DE682CB0FA90939519EA /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		F50519F42E4C3E0600E3A521 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F50519F32E4C3E0600E3A521 /* WebsocketDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F50519F22E4C3E0500E3A521 /* WebsocketDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F5051A062E4C3E0B00E3A521 /* Build configuration list for PBXNativeTarget "WebsocketDemo" */;
+			buildPhases = (
+				67A522310AEDA4C1444E03B1 /* [CP] Check Pods Manifest.lock */,
+				F50519EF2E4C3E0500E3A521 /* Sources */,
+				F50519F02E4C3E0500E3A521 /* Frameworks */,
+				F50519F12E4C3E0500E3A521 /* Resources */,
+				409E0965CAF046F4DB30077E /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				F50519F52E4C3E0600E3A521 /* WebsocketDemo */,
+			);
+			name = WebsocketDemo;
+			productName = WebsocketDemo;
+			productReference = F50519F32E4C3E0600E3A521 /* WebsocketDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F50519EB2E4C3E0500E3A521 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					F50519F22E4C3E0500E3A521 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = F50519EE2E4C3E0500E3A521 /* Build configuration list for PBXProject "WebsocketDemo" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F50519EA2E4C3E0500E3A521;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F50519F42E4C3E0600E3A521 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F50519F22E4C3E0500E3A521 /* WebsocketDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F50519F12E4C3E0500E3A521 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		409E0965CAF046F4DB30077E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WebsocketDemo/Pods-WebsocketDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-WebsocketDemo/Pods-WebsocketDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-WebsocketDemo/Pods-WebsocketDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		67A522310AEDA4C1444E03B1 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-WebsocketDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F50519EF2E4C3E0500E3A521 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		F5051A072E4C3E0B00E3A521 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D841D98A94FABF99497EC68C /* Pods-WebsocketDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q7VTK69WVB;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WebsocketDemo/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Ứng dụng cần quyền để truy cập video";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nguyennv.WebsocketDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F5051A082E4C3E0B00E3A521 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4BA0242A06027F90A840B7FA /* Pods-WebsocketDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q7VTK69WVB;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WebsocketDemo/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Ứng dụng cần quyền để truy cập video";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nguyennv.WebsocketDemo;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F5051A092E4C3E0B00E3A521 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 45A6H2LLW2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F5051A0A2E4C3E0B00E3A521 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 45A6H2LLW2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F50519EE2E4C3E0500E3A521 /* Build configuration list for PBXProject "WebsocketDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5051A092E4C3E0B00E3A521 /* Debug */,
+				F5051A0A2E4C3E0B00E3A521 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F5051A062E4C3E0B00E3A521 /* Build configuration list for PBXNativeTarget "WebsocketDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5051A072E4C3E0B00E3A521 /* Debug */,
+				F5051A082E4C3E0B00E3A521 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/apple/swift-nio.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.86.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		F55FF9CF2E4E0CDE00228C8A /* NIO */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIO;
+		};
+		F55FF9D12E4E0CDE00228C8A /* NIOConcurrencyHelpers */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOConcurrencyHelpers;
+		};
+		F55FF9D32E4E0CDE00228C8A /* NIOCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOCore;
+		};
+		F55FF9D52E4E0CDE00228C8A /* NIOEmbedded */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOEmbedded;
+		};
+		F55FF9D72E4E0CDE00228C8A /* NIOFoundationCompat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOFoundationCompat;
+		};
+		F55FF9D92E4E0CDE00228C8A /* NIOHTTP1 */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOHTTP1;
+		};
+		F55FF9DB2E4E0CDE00228C8A /* NIOPosix */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOPosix;
+		};
+		F55FF9DD2E4E0CDE00228C8A /* NIOTLS */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOTLS;
+		};
+		F55FF9DF2E4E0CDE00228C8A /* NIOTestUtils */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOTestUtils;
+		};
+		F55FF9E12E4E0CDE00228C8A /* NIOWebSocket */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = NIOWebSocket;
+		};
+		F55FF9E32E4E0CDE00228C8A /* _NIOConcurrency */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = _NIOConcurrency;
+		};
+		F55FF9E52E4E0CDE00228C8A /* _NIOFileSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = _NIOFileSystem;
+		};
+		F55FF9E72E4E0CDE00228C8A /* _NIOFileSystemFoundationCompat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F55FF9CE2E4E0CDE00228C8A /* XCRemoteSwiftPackageReference "swift-nio" */;
+			productName = _NIOFileSystemFoundationCompat;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F50519EB2E4C3E0500E3A521 /* Project object */;
+}
